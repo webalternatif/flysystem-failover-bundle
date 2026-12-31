@@ -24,7 +24,7 @@
         "webalternatif/flysystem-composite": "^0.4.0"
     },
     "require-dev": {
-        "doctrine/dbal": "^4.2",
+        "doctrine/dbal": "^4.3",
         "doctrine/orm": "^3.3",
         "infection/infection": "^0.29.10",
         "league/flysystem-memory": "^3.0",
@@ -35,7 +35,7 @@
         "vimeo/psalm": "^6.5"
     },
     "conflict": {
-        "doctrine/dbal": "<4",
+        "doctrine/dbal": "<4.3.0",
         "doctrine/orm": "<3"
     },
     "suggest": {
