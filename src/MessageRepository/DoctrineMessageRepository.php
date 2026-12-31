@@ -339,10 +339,10 @@ final class DoctrineMessageRepository implements MessageRepositoryInterface
         $table->addColumn('retry_count', Types::SMALLINT)
             ->setNotnull(true)
         ;
-        $table->addColumn('created_at', Types::DATETIME_MUTABLE)
+        $table->addColumn('created_at', Types::DATETIME_IMMUTABLE)
             ->setNotnull(true)
         ;
-        $table->addColumn('available_at', Types::DATETIME_MUTABLE)
+        $table->addColumn('available_at', Types::DATETIME_IMMUTABLE)
             ->setNotnull(true)
         ;
 
