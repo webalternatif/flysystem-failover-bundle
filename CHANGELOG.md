@@ -2,7 +2,7 @@
 
 ### 🐛 Bug fixes
 
-* Add composer conflict with doctrine/dbal < 4.3.0
+* Add composer conflict with doctrine/dbal < 4.3.0 ([#23](https://github.com/webalternatif/flysystem-failover-bundle/pull/23))
 
 ## v0.8.1 (October 23, 2026)
 
