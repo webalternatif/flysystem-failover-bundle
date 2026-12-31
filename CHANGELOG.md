@@ -1,4 +1,4 @@
-## v0.8.2 (unreleased)
+## v0.8.2 (December 31, 2026)
 
 ### 🐛 Bug fixes
 
